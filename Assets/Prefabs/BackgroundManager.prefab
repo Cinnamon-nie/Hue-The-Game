@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8093289996708150179
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3525585106593670595}
+  - component: {fileID: 7378824446466386225}
+  m_Layer: 0
+  m_Name: BackgroundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3525585106593670595
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8093289996708150179}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7378824446466386225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8093289996708150179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5edfefa3490de4e4e9ae87beda42b3f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cloudSprites:
+  - {fileID: 8875591370243746762, guid: 4e7dfc006155525439513033f6ef3e81, type: 3}
+  - {fileID: -8267144598275211663, guid: 4b196584e22231b4c9242487fef77aac, type: 3}
+  - {fileID: -5731500140864086410, guid: 350be87ab77ded8428ecbbaa9ed49e5b, type: 3}
+  - {fileID: -330946664044184760, guid: 1ed3046b751b4b34e9de4c7363999760, type: 3}
+  - {fileID: -3395730515928955655, guid: 69b920d3186d3854380f49420ffb2cda, type: 3}
+  cloudColor: {r: 1, g: 1, b: 1, a: 0.7058824}
+  minCloudScale: 4
+  maxCloudScale: 6
+  cellSize: 20
+  spawnChance: 0.75
+  minSpeed: 0.2
+  maxSpeed: 0.4
+  sortingOrder: -10
+  starFrames:
+  - {fileID: 6050630704302192494, guid: 94c9db205f9016540a6182dcf9fd836a, type: 3}
+  - {fileID: 1262377619570769407, guid: 76f5d47822332b04eb0dad93cc94969b, type: 3}
+  - {fileID: -2008099781912772143, guid: bba72be73fd33fd468179af463fc686d, type: 3}
+  - {fileID: -7287600645174575919, guid: 4d5c96c8d44ea0a4ba8cca2852dbd8f8, type: 3}
+  starColor: {r: 0.9748427, g: 0.9450253, b: 0.4567659, a: 0.7058824}
+  starScale: 2.5
+  starPoolSize: 40
+  minSpawnInterval: 1
+  maxSpawnInterval: 3
+  starFrameDelay: 0.5

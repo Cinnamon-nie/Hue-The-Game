@@ -1,0 +1,1989 @@
+fileFormatVersion: 2
+guid: 94b549de14ef5a641b7d643763cc5842
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -203399031340017267
+    second: stripe filter_0
+  - first:
+      213: 662651078535010314
+    second: stripe filter_1
+  - first:
+      213: -8886583412552729448
+    second: stripe filter_2
+  - first:
+      213: -6578204665389338033
+    second: stripe filter_3
+  - first:
+      213: 9140748285917333972
+    second: stripe filter_4
+  - first:
+      213: -5445322865338918484
+    second: stripe filter_5
+  - first:
+      213: -4691773436403987013
+    second: stripe filter_6
+  - first:
+      213: -6024204584470331013
+    second: stripe filter_7
+  - first:
+      213: 46256104589075098
+    second: stripe filter_8
+  - first:
+      213: -5563545671709561331
+    second: stripe filter_9
+  - first:
+      213: 8843293912067913800
+    second: stripe filter_10
+  - first:
+      213: 6202768727952471875
+    second: stripe filter_11
+  - first:
+      213: -6555503530885243897
+    second: stripe filter_12
+  - first:
+      213: -1576854846645091220
+    second: stripe filter_13
+  - first:
+      213: -3400058907226900534
+    second: stripe filter_14
+  - first:
+      213: 1534803665781324439
+    second: stripe filter_15
+  - first:
+      213: 8778849028862348994
+    second: stripe filter_16
+  - first:
+      213: 535053522097034289
+    second: stripe filter_17
+  - first:
+      213: 1881806416422410504
+    second: stripe filter_18
+  - first:
+      213: -5518920144551319567
+    second: stripe filter_19
+  - first:
+      213: -8911703681949178826
+    second: stripe filter_20
+  - first:
+      213: -7883418866014315459
+    second: stripe filter_21
+  - first:
+      213: 9211813172254558982
+    second: stripe filter_22
+  - first:
+      213: 7392247658984754737
+    second: stripe filter_23
+  - first:
+      213: -2322876957277204050
+    second: stripe filter_24
+  - first:
+      213: -8048560934410217566
+    second: stripe filter_25
+  - first:
+      213: -2639431376734955020
+    second: stripe filter_26
+  - first:
+      213: -6815861407563228378
+    second: stripe filter_27
+  - first:
+      213: 4815793055800342676
+    second: stripe filter_28
+  - first:
+      213: 1022477997564728710
+    second: stripe filter_29
+  - first:
+      213: -3674385381909657712
+    second: stripe filter_30
+  - first:
+      213: 2758799976707775194
+    second: stripe filter_31
+  - first:
+      213: -326591840776654069
+    second: stripe filter_32
+  - first:
+      213: 6775231946203905988
+    second: stripe filter_33
+  - first:
+      213: -5061294678464355290
+    second: stripe filter_34
+  - first:
+      213: -2756783122419885597
+    second: stripe filter_35
+  - first:
+      213: -296575748956431318
+    second: stripe filter_36
+  - first:
+      213: -2910583064199103882
+    second: stripe filter_37
+  - first:
+      213: 6260929494658572779
+    second: stripe filter_38
+  - first:
+      213: -5333958615588253906
+    second: stripe filter_39
+  - first:
+      213: -2360085240769858136
+    second: stripe filter_40
+  - first:
+      213: -1206777193010974387
+    second: stripe filter_41
+  - first:
+      213: -244092543379796997
+    second: stripe filter_42
+  - first:
+      213: 434936094014168517
+    second: stripe filter_43
+  - first:
+      213: 938883541979442548
+    second: stripe filter_44
+  - first:
+      213: 7469811515788625502
+    second: stripe filter_45
+  - first:
+      213: 148979533749990305
+    second: stripe filter_46
+  - first:
+      213: 7264977667214838717
+    second: stripe filter_47
+  - first:
+      213: -6974954897261043343
+    second: stripe filter_48
+  - first:
+      213: 8728059834661147853
+    second: stripe filter_49
+  - first:
+      213: -6990125031546305941
+    second: stripe filter_50
+  - first:
+      213: 963839851059719683
+    second: stripe filter_51
+  - first:
+      213: 785074880408654390
+    second: stripe filter_52
+  - first:
+      213: 5682864638128889236
+    second: stripe filter_53
+  - first:
+      213: 4678582905462974128
+    second: stripe filter_54
+  - first:
+      213: -11803945107991797
+    second: stripe filter_55
+  - first:
+      213: 7521235990741083755
+    second: stripe filter_56
+  - first:
+      213: 5571013308988362602
+    second: stripe filter_57
+  - first:
+      213: -3108007605232855634
+    second: stripe filter_58
+  - first:
+      213: -2310384498187925527
+    second: stripe filter_59
+  - first:
+      213: 2456559993972585658
+    second: stripe filter_60
+  - first:
+      213: 3106199114421438312
+    second: stripe filter_61
+  - first:
+      213: -2410685249989219341
+    second: stripe filter_62
+  - first:
+      213: 1269820588128904784
+    second: stripe filter_63
+  - first:
+      213: 1655018904582255778
+    second: stripe filter_64
+  - first:
+      213: 2691773149832915003
+    second: stripe filter_65
+  - first:
+      213: 7222930834887310532
+    second: stripe filter_66
+  - first:
+      213: 2392721264376854094
+    second: stripe filter_67
+  - first:
+      213: -1663918847357115614
+    second: stripe filter_68
+  - first:
+      213: -4774743611543247426
+    second: stripe filter_69
+  - first:
+      213: -2253223556434958361
+    second: stripe filter_70
+  - first:
+      213: -5144542414502900546
+    second: stripe filter_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stripe filter_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1072
+        width: 1920
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89d15d98a16d2df0800000000000000
+      internalID: -203399031340017267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08db1225a5323900800000000000000
+      internalID: 662651078535010314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1041
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c7aeb28738ca480800000000000000
+      internalID: -8886583412552729448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1026
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42b6aba5b585b4a0800000000000000
+      internalID: -6578204665389338033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1011
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d90d53e2267ade70800000000000000
+      internalID: 9140748285917333972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 996
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9592c54b35e64b0800000000000000
+      internalID: -5445322865338918484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 981
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdc68ceae873eeb0800000000000000
+      internalID: -4691773436403987013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 966
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71cd5819d9b56ca0800000000000000
+      internalID: -6024204584470331013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 951
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92a9ba9ea554a000800000000000000
+      internalID: 46256104589075098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 1920
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ee61240b05ac2b0800000000000000
+      internalID: -5563545671709561331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 920
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848be2195f0b9ba70800000000000000
+      internalID: 8843293912067913800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 905
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347328d5b49a41650800000000000000
+      internalID: 6202768727952471875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 890
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c14cd654c2605a0800000000000000
+      internalID: -6555503530885243897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 875
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64cd5b1fd2ed1ae0800000000000000
+      internalID: -1576854846645091220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 860
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7765b207090d0d0800000000000000
+      internalID: -3400058907226900534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 845
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79afcd26dc7bc4510800000000000000
+      internalID: 1534803665781324439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 830
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce8f1eedacb4d970800000000000000
+      internalID: 8778849028862348994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 815
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1345a60f754ec6700800000000000000
+      internalID: 535053522097034289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 799
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80998ea27f48d1a10800000000000000
+      internalID: 1881806416422410504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f765487e5bd863b0800000000000000
+      internalID: -5518920144551319567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 769
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634e0eda7b4435480800000000000000
+      internalID: -8911703681949178826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 754
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c9a9b3f48789290800000000000000
+      internalID: -7883418866014315459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 739
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b4f7d164fe6df70800000000000000
+      internalID: 9211813172254558982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 724
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ecf7d741a869660800000000000000
+      internalID: 7392247658984754737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 709
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea15d88e6bb73cfd0800000000000000
+      internalID: -2322876957277204050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 694
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a794672974cd4090800000000000000
+      internalID: -8048560934410217566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 679
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f951bca52bde5bd0800000000000000
+      internalID: -2639431376734955020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 663
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b56eb69223961a0800000000000000
+      internalID: -6815861407563228378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 648
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498b5c2e44225d240800000000000000
+      internalID: 4815793055800342676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 633
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6859f7b4252903e00800000000000000
+      internalID: 1022477997564728710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 618
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097036f76f5f10dc0800000000000000
+      internalID: -3674385381909657712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 603
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adad50a46f9394620800000000000000
+      internalID: 2758799976707775194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 588
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0377ff7376b77bf0800000000000000
+      internalID: -326591840776654069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 573
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfbc50fe85760e50800000000000000
+      internalID: 6775231946203905988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 558
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624ae8a4e4ba2c9b0800000000000000
+      internalID: -5061294678464355290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 543
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9de513b50fdb9d0800000000000000
+      internalID: -2756783122419885597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 527
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cd47a7de952ebf0800000000000000
+      internalID: -296575748956431318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67af421cf188b97d0800000000000000
+      internalID: -2910583064199103882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 497
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1e3ec143a43e650800000000000000
+      internalID: 6260929494658572779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 482
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f4a3f46e8f9f5b0800000000000000
+      internalID: -5333958615588253906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 467
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a535405afa4f3fd0800000000000000
+      internalID: -2360085240769858136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 452
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41b987698aa04fe0800000000000000
+      internalID: -1206777193010974387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 437
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb8683002fcc9cf0800000000000000
+      internalID: -244092543379796997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 422
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdd5b7b214390600800000000000000
+      internalID: 434936094014168517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 407
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d25256b95970d00800000000000000
+      internalID: 938883541979442548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 391
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5604b13ff91aa760800000000000000
+      internalID: 7469811515788625502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 376
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3b8fbb818411200800000000000000
+      internalID: 148979533749990305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 361
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb8c7362b262d460800000000000000
+      internalID: 7264977667214838717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 346
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1716260d97bf33f90800000000000000
+      internalID: -6974954897261043343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 331
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc415572d2c402970800000000000000
+      internalID: 8728059834661147853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62cd1fa1561efe90800000000000000
+      internalID: -6990125031546305941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 301
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ea7c6ec3f306d00800000000000000
+      internalID: 963839851059719683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 286
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63217d8b17525ea00800000000000000
+      internalID: 785074880408654390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 271
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d1d4e77479dde40800000000000000
+      internalID: 5682864638128889236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6e5544d5aade040800000000000000
+      internalID: 4678582905462974128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03d3ecdf5016dff0800000000000000
+      internalID: -11803945107991797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66610cc84cc06860800000000000000
+      internalID: 7521235990741083755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 210
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f89398617305d40800000000000000
+      internalID: 5571013308988362602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 195
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea512eacc832ed4d0800000000000000
+      internalID: -3108007605232855634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e780f23a8ddfefd0800000000000000
+      internalID: -2310384498187925527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 165
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4fb229c44771220800000000000000
+      internalID: 2456559993972585658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86709b023af6b1b20800000000000000
+      internalID: 3106199114421438312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 1920
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb6e1999868b8ed0800000000000000
+      internalID: -2410685249989219341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 119
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056a6ebd81f4f9110800000000000000
+      internalID: 1269820588128904784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a47e20dceec7f610800000000000000
+      internalID: 1655018904582255778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 89
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38a9bb0b691b5520800000000000000
+      internalID: 2691773149832915003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 74
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc7caa53510d3460800000000000000
+      internalID: 7222930834887310532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 59
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46b4b11057a43120800000000000000
+      internalID: 2392721264376854094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 44
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223a338cf9298e8e0800000000000000
+      internalID: -1663918847357115614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb52664abf3bcbdb0800000000000000
+      internalID: -4774743611543247426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 1920
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7e62f0d11fab0e0800000000000000
+      internalID: -2253223556434958361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stripe filter_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebccf935ee9ea98b0800000000000000
+      internalID: -5144542414502900546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stripe filter_0: -203399031340017267
+      stripe filter_1: 662651078535010314
+      stripe filter_10: 8843293912067913800
+      stripe filter_11: 6202768727952471875
+      stripe filter_12: -6555503530885243897
+      stripe filter_13: -1576854846645091220
+      stripe filter_14: -3400058907226900534
+      stripe filter_15: 1534803665781324439
+      stripe filter_16: 8778849028862348994
+      stripe filter_17: 535053522097034289
+      stripe filter_18: 1881806416422410504
+      stripe filter_19: -5518920144551319567
+      stripe filter_2: -8886583412552729448
+      stripe filter_20: -8911703681949178826
+      stripe filter_21: -7883418866014315459
+      stripe filter_22: 9211813172254558982
+      stripe filter_23: 7392247658984754737
+      stripe filter_24: -2322876957277204050
+      stripe filter_25: -8048560934410217566
+      stripe filter_26: -2639431376734955020
+      stripe filter_27: -6815861407563228378
+      stripe filter_28: 4815793055800342676
+      stripe filter_29: 1022477997564728710
+      stripe filter_3: -6578204665389338033
+      stripe filter_30: -3674385381909657712
+      stripe filter_31: 2758799976707775194
+      stripe filter_32: -326591840776654069
+      stripe filter_33: 6775231946203905988
+      stripe filter_34: -5061294678464355290
+      stripe filter_35: -2756783122419885597
+      stripe filter_36: -296575748956431318
+      stripe filter_37: -2910583064199103882
+      stripe filter_38: 6260929494658572779
+      stripe filter_39: -5333958615588253906
+      stripe filter_4: 9140748285917333972
+      stripe filter_40: -2360085240769858136
+      stripe filter_41: -1206777193010974387
+      stripe filter_42: -244092543379796997
+      stripe filter_43: 434936094014168517
+      stripe filter_44: 938883541979442548
+      stripe filter_45: 7469811515788625502
+      stripe filter_46: 148979533749990305
+      stripe filter_47: 7264977667214838717
+      stripe filter_48: -6974954897261043343
+      stripe filter_49: 8728059834661147853
+      stripe filter_5: -5445322865338918484
+      stripe filter_50: -6990125031546305941
+      stripe filter_51: 963839851059719683
+      stripe filter_52: 785074880408654390
+      stripe filter_53: 5682864638128889236
+      stripe filter_54: 4678582905462974128
+      stripe filter_55: -11803945107991797
+      stripe filter_56: 7521235990741083755
+      stripe filter_57: 5571013308988362602
+      stripe filter_58: -3108007605232855634
+      stripe filter_59: -2310384498187925527
+      stripe filter_6: -4691773436403987013
+      stripe filter_60: 2456559993972585658
+      stripe filter_61: 3106199114421438312
+      stripe filter_62: -2410685249989219341
+      stripe filter_63: 1269820588128904784
+      stripe filter_64: 1655018904582255778
+      stripe filter_65: 2691773149832915003
+      stripe filter_66: 7222930834887310532
+      stripe filter_67: 2392721264376854094
+      stripe filter_68: -1663918847357115614
+      stripe filter_69: -4774743611543247426
+      stripe filter_7: -6024204584470331013
+      stripe filter_70: -2253223556434958361
+      stripe filter_71: -5144542414502900546
+      stripe filter_8: 46256104589075098
+      stripe filter_9: -5563545671709561331
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
