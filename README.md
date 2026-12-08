@@ -6,7 +6,7 @@
 
 Với thao tác điều hướng bốn hướng theo từng ô lưới, người chơi từng bước tương tác với các ô gạch màu, gương phản chiếu, cọ vẽ và cổng dịch chuyển. Câu đố nằm ở quy luật biến đổi của **Vòng tròn màu RYB**: mỗi lần bước qua một ô màu, sắc độ hiện tại của nhân vật sẽ hòa trộn hoặc đảo ngược sang một màu mới. Số bước đi bị giới hạn khiến việc tính toán thứ tự đi qua từng ô trở thành chìa khóa của lời giải.
 
-Repository này là mã nguồn dự án **Hue The Game**, được phát triển bằng **Unity** và **C#** với đồ họa **2D Pixel Art** tối giản, gồm 50 màn chơi được thiết kế thủ công.
+Repository này là mã nguồn dự án **Hue The Game**, được phát triển bằng **Unity** và **C#** với đồ họa **2D Pixel Art** tối giản, gồm 35 màn chơi được thiết kế thủ công.
 
 | Đặc điểm | Nội dung |
 | :--- | :--- |
