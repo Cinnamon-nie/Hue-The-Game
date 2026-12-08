@@ -11,7 +11,7 @@ Repository này là mã nguồn dự án **Hue The Game**, được phát triể
 | Đặc điểm | Nội dung |
 | :--- | :--- |
 | **Thể loại** | Puzzle · Logic · Giải đố theo lưới (Grid-based) |
-| **Hình thức** | Game 2D Pixel Art, chơi theo từng màn (50 màn chơi) |
+| **Hình thức** | Game 2D Pixel Art, chơi theo từng màn (35 màn chơi) |
 | **Tương tác chính** | Điều hướng D-Pad 4 hướng theo ô lưới, thu phóng và kéo quan sát bản đồ |
 | **Thử thách** | Đạt đúng màu sắc của ô đích trong giới hạn số bước đi cho phép |
 
